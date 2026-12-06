@@ -14,24 +14,23 @@ turtle.setup(600, 600, 0, 0)             # Set the size of the window
 tina = turtle.Turtle()                   # Create a turtle named tina
 
 tina.shape('turtle')                     # Set the shape of the turtle to a turtle
-tina.speed(2)                            # Move at a moderate speed, not too fast.
+tina.speed(0)                            # Move at a moderate speed, not too fast.
 
 def draw_polygon(sides):
 
-    angle = ...                          # Calculate angle from number of sides
-    
-    for i in range(...):                 # Loop through the number of sides
-        ...                              # Move tina forward by the forward distance
-        ...                              # Turn tina left by the left turn
+    angle = 360/sides
+    for i in range(sides):                 # Loop through the number of sides
+        tina.forward(10)                             # Move tina forward by the forward distance
+        tina.left(angle)                              # Turn tina left by the left turn
 
-draw_polygon(...)                        # Draw a square
+draw_polygon(4)                        # Draw a square
 
-...                                      # Move tina to another spot on the screen
+tina.goto(100 ,-200)                                      # Move tina to another spot on the screen
 
-draw_polygon(...)                        # Draw a pentagon
+draw_polygon(5)                        # Draw a pentagon
 
-...                                      # Move tina to another spot on the screen
+tina.goto(10 ,-200)                                     # Move tina to another spot on the screen
 
-draw_polygon(...)                        # Draw a hexagon
+draw_polygon(6)                        # Draw a hexagon
 
 turtle.exitonclick()                     # Close the window when we click on it
